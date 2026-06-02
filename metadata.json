@@ -1,0 +1,6 @@
+{
+  "name": "Spiritus Academy",
+  "description": "Modern premium secondary school website inspired by high-end private education, adapted for a ZIMSEC secondary school in Bulawayo, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
